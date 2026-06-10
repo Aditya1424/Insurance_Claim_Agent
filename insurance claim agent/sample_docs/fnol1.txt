@@ -1,0 +1,45 @@
+Policy Number: POL123456
+
+Policyholder Name: John Smith
+
+Effective Dates:
+01-Jan-2025 to 31-Dec-2025
+
+Incident Date:
+10-May-2025
+
+Incident Time:
+14:30
+
+Location:
+Bangalore
+
+Description:
+Vehicle collision at traffic signal.
+
+Claimant:
+John Smith
+
+Third Parties:
+None
+
+Contact Details:
+9876543210
+
+Asset Type:
+Car
+
+Asset ID:
+KA01AB1234
+
+Estimated Damage:
+18000
+
+Claim Type:
+Vehicle
+
+Attachments:
+Photos, FIR
+
+Initial Estimate:
+20000
